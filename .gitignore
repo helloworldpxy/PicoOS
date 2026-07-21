@@ -1,0 +1,20 @@
+# 构建目录（不提交，本地重新生成）
+pico_build/
+
+# QEMU 测试编译产物
+qemu_test/*.o
+qemu_test/*.elf
+qemu_test/*.bin
+qemu_test/*.hex
+qemu_test/*.map
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS 文件
+.DS_Store
+Thumbs.db
